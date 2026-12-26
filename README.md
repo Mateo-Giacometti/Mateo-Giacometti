@@ -10,7 +10,7 @@
 
 ###
 
-<p align="left">I currently live in Victoria, Buenos Aires, Argentina 🇦🇷. <br><br>Primarily interested in Computer Vision 👁️, Reinforcement Learning 🦿 and Natural Language Processing 📝.<br><br>Other passions of mine are cinema 🎥, reading 📖, basketball 🏀 and soccer 🩵💛🩵.<br><br>Seeking to join a dynamic and innovative environment where I can contribute my technical skills, continue growing professionally, and begin building my career in the technology sector.</p>
+<p align="left">I currently live in San Nicolás de los Arroyos, Buenos Aires, Argentina 🇦🇷. <br><br>Primarily interested in Computer Vision 👁️, Reinforcement Learning 🦿 and Natural Language Processing 📝.<br><br>Other passions of mine are cinema 🎥, reading 📖, basketball 🏀 and soccer 🩵💛🩵.<br><br>Seeking to join a dynamic and innovative environment where I can contribute my technical skills, continue growing professionally, and begin building my career in the technology sector.</p>
 
 ###
 
