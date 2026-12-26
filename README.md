@@ -2,7 +2,7 @@
 
 ###
 
-<p align="left">My name is Mateo Giacometti, but my friends call me Giaco. I'm a final-year student of Artificial Intelligence Engineering at the University of San Andrés, and I also have a background as an Electronics Technician.</p>
+<p align="left">My name is Mateo Giacometti, but my friends call me Giaco. I'm an Artificial Intelligence Engineering student at Universidad de San Andrés. I've completed all my coursework and I'm currently working on my thesis. I also have a background as an Electronics Technician.</p>
 
 ###
 
